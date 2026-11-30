@@ -1,16 +1,67 @@
-/* Official MEC artwork. Keep the supplied image intact and frame its existing margins. */
-.mec-official-symbol{display:inline-block!important;position:relative!important;overflow:hidden!important;flex:0 0 64px!important;width:64px!important;height:40px!important;background:#f2e2fa!important;border-radius:4px!important;border:0!important;padding:0!important;vertical-align:middle}
-.mec-official-symbol>img{display:block!important;position:absolute!important;width:90px!important;max-width:none!important;height:auto!important;left:-14px!important;top:-18px!important;object-fit:contain!important;filter:none!important}
-.mec-official-wordmark{display:inline-block!important;position:relative!important;overflow:hidden!important;flex:none!important;width:208px!important;height:130px!important;background:#f2e2fa!important;vertical-align:middle}
-.mec-official-wordmark>img{display:block!important;position:absolute!important;width:768px!important;max-width:none!important;height:auto!important;left:-280px!important;top:-68px!important;object-fit:contain!important;filter:none!important}
-
-.sidebar .brand-mark,.sidebar .monogram,.load-screen .monogram{display:inline-block!important;width:64px!important;height:40px!important;flex:0 0 64px!important;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:4px!important;padding:0!important}
-.sidebar .brand-mark>span,.sidebar .monogram>span{display:none!important}
-
-.sidebar .brandmark{display:inline-block!important;width:64px!important;height:40px!important;flex:0 0 64px!important;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:4px!important;padding:0!important}
-.sidebar .brandmark>span{display:none!important}
+/* MEC identity: original transparent artwork, readable type and calm surfaces. */
+:root{--purple:#360b5c;--plum:#573473;--deep:#2a1042;--ink:#282333;--muted:#706779;--line:#e6e1ed;--background:#f7f6f9;--surface:#f7f6f9}
+body{font-family:Montserrat,"Segoe UI",Arial,sans-serif;font-size:16px;color:var(--ink);background:#f7f6f9}
+.sidebar,.shell>aside{background:#fff!important;color:#51445f!important;border-right:1px solid #e6e1ed;box-shadow:none}
+.sidebar .brand,.shell>aside>.brand{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:0!important;margin:0 0 28px!important;padding:0!important;min-height:58px;color:#360b5c!important;letter-spacing:0}
+.sidebar .brand> :last-child:not(.mec-official-symbol):not(.mec-site-logo),.shell>aside>.brand>small,.mec-site-logo>.mec-site-wordmark{display:none!important}
+.mec-official-symbol,.mec-official-wordmark{display:inline-block!important;position:relative!important;overflow:hidden!important;flex:0 0 212px!important;width:212px!important;height:44px!important;background:transparent!important;border:0!important;border-radius:0!important;padding:0!important;vertical-align:middle}
+.mec-official-symbol>img,.mec-official-wordmark>img{display:block!important;position:absolute!important;width:304px!important;height:auto!important;max-width:none!important;left:-47px!important;top:-101px!important;filter:none!important;object-fit:contain!important}
+.mec-site-logo{display:inline-flex!important;align-items:center!important}
+.sidebar .brandmark,.sidebar .monogram,.sidebar .brand-mark,.load-screen .monogram,.shell>aside>.brand>span:first-child:not(.mec-official-symbol){display:block!important;position:relative!important;overflow:hidden!important;flex:0 0 212px!important;width:212px!important;height:44px!important;background:transparent url('/mec-logo-transparent.png') -47px -101px / 304px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:0!important;padding:0!important}
+.sidebar .brandmark>span,.sidebar .monogram>span,.sidebar .brand-mark>span,.shell>aside>.brand>span:first-child:not(.mec-official-symbol)>span{display:none!important}
+.sidebar nav button,.sidebar nav a,.shell>aside>nav button{color:#65576f!important;font-size:14px!important;line-height:1.45;min-height:44px;border-radius:8px!important;white-space:normal}
+.sidebar nav button:hover,.sidebar nav a:hover,.shell>aside>nav button:hover{background:#f6f2fa!important;color:#360b5c!important}
+.sidebar nav button.active,.sidebar nav a.active,.shell>aside>nav button.active{background:#eee5f7!important;color:#360b5c!important;font-weight:650!important;box-shadow:none!important}
+.sidebar nav button.active svg{color:#6a3f91!important}
+.workspace-label,.nav-label,.sidebar-label,.shell>aside>.workspace{font-size:11px!important;letter-spacing:.13em!important;color:#867393!important;font-weight:650!important}
+.workspace-switch{background:#faf7fd!important;border-color:#e6ddef!important;color:#4b355c!important;font-size:13px!important}
+.workspace-switch small,.private-note small,.coach-avatar small,.sidebar-bottom p,.sidebar-bottom small{color:#83738e!important;font-size:12px!important}
+.workspace-icon{background:#eee5f6!important;color:#603b7c!important}
+.private-note,.coach-avatar,.sidebar-footer{border-color:#e8e1ee!important;color:#74647f!important}
+.private-note,.sidebar-footer{font-size:12px!important}
+.sidebar-bottom{padding-top:24px!important}
+.coach-avatar>span:first-child{background:#eee5f6!important;color:#603b7c!important}
+.topbar{background:#fff!important;border-bottom:1px solid #e7e1ec!important;box-shadow:none;min-height:76px}
+.breadcrumb,.private-pill,.top-date,.topbar small{font-size:13px!important;color:#7a6b86!important}
+.page-heading{margin-bottom:30px!important;gap:22px}
+.page-heading h1{font-size:clamp(28px,2.7vw,38px)!important;line-height:1.2!important;letter-spacing:-1.1px!important;color:#2e163f!important;font-weight:650!important}
+.page-heading p{font-size:15px!important;line-height:1.75!important;max-width:760px;color:#776a82!important}
+.eyebrow{font-size:11px!important;letter-spacing:.13em!important;color:#78548e!important;font-weight:650!important}
+.panel,.summary-card,.coachee-card,.record-card,.table-wrap,.period-bar,.report-section{border-color:#e7e1ec!important;border-radius:12px!important;box-shadow:0 3px 12px #32134704!important}
+.panel h2,.section-heading h2,.section-title h2{font-size:18px!important;line-height:1.4!important;color:#3b264a!important}
+.panel p,.info-line,.record-card p,.report-note p,.detail-block p{font-size:14px!important;line-height:1.8!important;color:#75667f!important}
+.primary,.secondary,.primary-button{font-size:14px!important;min-height:42px;border-radius:8px!important;padding:10px 16px!important;font-weight:600!important}
+.primary,.primary-button{background:#573473!important;color:#fff!important;border-color:#573473!important;box-shadow:0 3px 8px #360b5c12!important}
+.primary:hover,.primary-button:hover{background:#3d195d!important}
+.secondary{background:white!important;border-color:#dfd5e7!important;color:#5a426d!important;box-shadow:none!important}
+.tabs button{font-size:14px!important;padding-bottom:15px!important;color:#8a7799!important}
+.tabs button.active{color:#573473!important;border-bottom-color:#573473!important;font-weight:600!important}
+.search input,input,textarea,select{font-size:14px!important}
+.table-wrap th,th{font-size:11px!important;letter-spacing:.06em!important}
+.table-wrap td,td{font-size:14px!important;line-height:1.6!important}
+.table-wrap td strong,td strong{font-size:14px!important}
+.table-wrap td small,td small{font-size:12px!important}
+.summary-card>span,.metric>span{font-size:13px!important;color:#83718e!important}
+.summary-card>strong,.metric>strong{color:#4d2d64!important;letter-spacing:-1px}
+.summary-card>small,.metric>small{font-size:12px!important;line-height:1.7!important}
+.coachee-card h3,.record-card h3{font-size:16px!important;color:#4a315d!important}
+.coachee-card .focus{font-size:13px!important;line-height:1.75!important;min-height:46px}
+.coachee-stats span,.card-footer,.record-bottom>span:last-child{font-size:11px!important;line-height:1.6!important}
+.coachee-stats strong{font-size:20px!important}
+.text-button,.badge{font-size:12px!important}
+.hero-panel{background:#f0e8f7!important;border:1px solid #e4d6ef!important}
+.hero-panel h2{color:#4b2768!important;line-height:1.35!important}
+.hero-panel p{color:#7c6390!important;font-size:14px!important;line-height:1.8!important}
+.document-brand{min-height:100px!important;align-items:flex-start!important;gap:30px!important;padding-bottom:24px!important;border-bottom:1px solid #e7deee;margin-bottom:26px}
+.document-brand>.mec-official-wordmark{width:264px!important;height:54px!important;flex-basis:264px!important}
+.document-brand>.mec-official-wordmark>img{width:380px!important;left:-58px!important;top:-126px!important}
 .document-brand>img{display:none!important}
-.document-brand:before{content:"";display:block;flex:0 0 208px;width:208px;height:130px;background:#f2e2fa url('/mec-logo-banner.png') -280px -68px / 768px auto no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-
-.shell>aside>.brand>span:first-child{display:inline-block!important;position:relative!important;overflow:hidden!important;width:64px!important;height:40px!important;flex:0 0 64px!important;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:4px!important;padding:0!important}
-.shell>aside>.brand>span:first-child>span{display:none!important}
+.document-brand:has(>.mec-official-wordmark):before{display:none!important}
+.document-brand:not(:has(>.mec-official-wordmark)):before{content:"";display:block;flex:0 0 264px;width:264px;height:54px;background:transparent url('/mec-logo-transparent.png') -58px -126px / 380px auto no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.reference-invoice .document-brand>div{font-family:Montserrat,Arial,sans-serif!important;font-size:27px!important;font-weight:650!important;letter-spacing:3px!important;color:#664b7b!important;-webkit-text-stroke:0!important}
+.reference-invoice .document-items th{background:#f5f0f9!important;color:#6d4f83!important;letter-spacing:.06em!important}
+.reference-invoice .document-total{color:#48235f!important}
+.reference-invoice .document-footer{color:#8b7a96!important;font-size:10px!important;border-top:1px solid #e6deed!important}
+@media(max-width:900px){.sidebar .brand .mec-official-symbol{width:152px!important;flex-basis:152px!important;height:36px!important}.sidebar .brand .mec-official-symbol>img{width:216px!important;left:-33px!important;top:-71px!important}.sidebar .brandmark,.sidebar .monogram,.sidebar .brand-mark{width:152px!important;flex-basis:152px!important;height:36px!important;background-size:216px auto!important;background-position:-33px -71px!important}.sidebar nav button,.sidebar nav a{font-size:13px!important}.page-heading h1{font-size:28px!important}}
+@media(max-width:640px){.page-heading{flex-wrap:wrap}.page-heading p{font-size:14px!important}.document-brand{gap:12px!important}.document-brand>.mec-official-wordmark,.document-brand:not(:has(>.mec-official-wordmark)):before{max-width:190px!important;flex-basis:190px!important}.reference-invoice .document-brand>div{font-size:22px!important;letter-spacing:1px!important}}
+@media print{body{background:#fff}.reference-invoice .document-brand>.mec-official-wordmark{width:264px!important;flex-basis:264px!important}.reference-invoice .document-brand>div{font-size:27px!important}.reference-invoice td{font-size:11px!important}}

@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/mec-symbol.png" />
+    <link rel="icon" type="image/png" href="/mec-logo-transparent.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#360B5C" />
     <meta name="description" content="MEC Time Tracker - Clock in, track breaks, and log coaching sessions" />
@@ -22,9 +22,16 @@
         -moz-osx-font-smoothing: grayscale;
       }
     
-.tracker-column>div:first-child>div:first-child>.viga::before{content:"";display:inline-block;width:64px;height:40px;margin-right:12px;vertical-align:middle;border-radius:4px;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+
+
+body{background:#f7f6fa;font-family:Montserrat,Arial,sans-serif!important;color:#3b2848}
+button,input,textarea,.viga{font-family:Montserrat,Arial,sans-serif!important}
+.viga{font-weight:600!important;letter-spacing:-.4px!important}
+.tracker-column>div:first-child>div:first-child{align-items:flex-start!important;padding-bottom:24px;border-bottom:1px solid #e4dbea}
+.tracker-column>div:first-child>div:first-child>.viga::before{content:"";display:block;width:248px;height:50px;margin:0 0 16px;border-radius:0;background:transparent url('/mec-logo-transparent.png') -55px -118px / 356px auto no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 </style>
-  </head>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"/>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/main.jsx"></script>
