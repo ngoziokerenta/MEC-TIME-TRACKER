@@ -1,0 +1,16 @@
+/* Official MEC artwork. Keep the supplied image intact and frame its existing margins. */
+.mec-official-symbol{display:inline-block!important;position:relative!important;overflow:hidden!important;flex:0 0 64px!important;width:64px!important;height:40px!important;background:#f2e2fa!important;border-radius:4px!important;border:0!important;padding:0!important;vertical-align:middle}
+.mec-official-symbol>img{display:block!important;position:absolute!important;width:90px!important;max-width:none!important;height:auto!important;left:-14px!important;top:-18px!important;object-fit:contain!important;filter:none!important}
+.mec-official-wordmark{display:inline-block!important;position:relative!important;overflow:hidden!important;flex:none!important;width:208px!important;height:130px!important;background:#f2e2fa!important;vertical-align:middle}
+.mec-official-wordmark>img{display:block!important;position:absolute!important;width:768px!important;max-width:none!important;height:auto!important;left:-280px!important;top:-68px!important;object-fit:contain!important;filter:none!important}
+
+.sidebar .brand-mark,.sidebar .monogram,.load-screen .monogram{display:inline-block!important;width:64px!important;height:40px!important;flex:0 0 64px!important;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:4px!important;padding:0!important}
+.sidebar .brand-mark>span,.sidebar .monogram>span{display:none!important}
+
+.sidebar .brandmark{display:inline-block!important;width:64px!important;height:40px!important;flex:0 0 64px!important;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:4px!important;padding:0!important}
+.sidebar .brandmark>span{display:none!important}
+.document-brand>img{display:none!important}
+.document-brand:before{content:"";display:block;flex:0 0 208px;width:208px;height:130px;background:#f2e2fa url('/mec-logo-banner.png') -280px -68px / 768px auto no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+
+.shell>aside>.brand>span:first-child{display:inline-block!important;position:relative!important;overflow:hidden!important;width:64px!important;height:40px!important;flex:0 0 64px!important;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat!important;font-size:0!important;color:transparent!important;letter-spacing:0!important;border:0!important;border-radius:4px!important;padding:0!important}
+.shell>aside>.brand>span:first-child>span{display:none!important}

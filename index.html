@@ -2,7 +2,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" href="/mec-symbol.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#360B5C" />
     <meta name="description" content="MEC Time Tracker - Clock in, track breaks, and log coaching sessions" />
@@ -21,7 +21,9 @@
         -webkit-font-smoothing: antialiased;
         -moz-osx-font-smoothing: grayscale;
       }
-    </style>
+    
+.tracker-column>div:first-child>div:first-child>.viga::before{content:"";display:inline-block;width:64px;height:40px;margin-right:12px;vertical-align:middle;border-radius:4px;background:#f2e2fa url('/mec-symbol.png') center / 90px auto no-repeat;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+</style>
   </head>
   <body>
     <div id="root"></div>
